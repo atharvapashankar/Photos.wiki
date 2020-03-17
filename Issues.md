@@ -1,0 +1,2 @@
+As the project was to be deployed to AWS through docker, docker was required. But the main issue of the docker is it works with Windows pro and edu version. So our installed the docker on the library laptops but still the docker didn't work efficiently there were errors which we tried to solve but it didn't worked.
+So we tried to deploy directly to AWS but still there were some errors which we were not able to solve.
